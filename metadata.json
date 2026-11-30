@@ -1,0 +1,6 @@
+{
+  "name": "Nusantara Swalayan Enterprise OS",
+  "description": "Software Swalayan multi-user offline-first & cloud: POS barcode kilat, manajemen stok & kedaluwarsa, laba rugi real-time, loyalitas member, opname & laporan pajak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
